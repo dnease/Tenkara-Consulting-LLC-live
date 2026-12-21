@@ -387,6 +387,60 @@ section {
     margin: 0;
 }
 
+/* ── News ─────────────────────────────────────────── */
+.news-item {
+    max-width: 820px;
+    margin: 0 auto 2rem;
+    background: var(--tk-bone);
+    padding: 2rem;
+    border-radius: 6px;
+    box-shadow: var(--tk-shadow-sm);
+    border-left: 3px solid var(--tk-orange);
+}
+
+.news-item h2,
+.news-item h3 {
+    color: var(--tk-teal);
+    font-size: 1.3rem;
+    line-height: 1.35;
+    margin-bottom: 0.75rem;
+    font-weight: 700;
+}
+
+.news-item p {
+    color: var(--tk-mute);
+    font-size: 0.97rem;
+    line-height: 1.65;
+    margin-bottom: 0.85rem;
+}
+
+.news-item p:last-child {
+    margin-bottom: 0;
+}
+
+.news-item .news-meta {
+    font-size: 0.88rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.news-more {
+    text-align: center;
+}
+
+.news-page {
+    padding: 7rem 0 5rem;
+    min-height: 80vh;
+}
+
+.news-page .container {
+    max-width: 860px;
+}
+
+.news-page h1 {
+    margin-bottom: 1.5rem;
+}
+
 /* ── About ────────────────────────────────────────── */
 .about {
     background: var(--tk-paper);
@@ -822,6 +876,19 @@ header.scrolled {
     font-size: 0.97rem;
     margin-bottom: 0;
     line-height: 1.65;
+}
+
+/* Keep the menu on one line on tablets and small laptops */
+@media (max-width: 1100px) {
+    .nav-links {
+        gap: 1rem;
+    }
+
+    .nav-links a {
+        font-size: 0.8rem;
+        letter-spacing: 0.01em;
+        white-space: nowrap;
+    }
 }
 
 /* ── Responsive ───────────────────────────────────── */
