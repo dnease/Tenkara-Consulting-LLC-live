@@ -568,6 +568,19 @@ footer {
     letter-spacing: 0.02em;
 }
 
+.footer-links {
+    margin-top: 0.6rem;
+}
+
+.footer-links a {
+    color: var(--tk-paper);
+    text-underline-offset: 3px;
+}
+
+.footer-links a:hover {
+    color: var(--tk-clay);
+}
+
 /* ── Header scroll state ──────────────────────────── */
 header.scrolled {
     background: rgba(0, 48, 48, 0.93); /* --tk-teal at 93% opacity */
